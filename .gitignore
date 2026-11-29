@@ -2,3 +2,4 @@
 .idea/
 data/*.csv
 data/*.db
+models/*.joblib

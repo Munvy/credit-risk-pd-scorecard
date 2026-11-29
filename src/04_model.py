@@ -45,7 +45,7 @@ scorecard = Scorecard(
 scorecard.fit(X_train, y_train)
 
 # 1. Information Value (IV) ranking from fitted binning process
-summary_iv = scorecard.binning_process.summary()
+summary_iv = scorecard.binning_process_.summary()
 print("\n=== RANKING INFORMATION VALUE (IV) ===")
 print(summary_iv[["name", "dtype", "status", "selected", "n_bins", "iv"]]
       .sort_values(by="iv", ascending=False)
